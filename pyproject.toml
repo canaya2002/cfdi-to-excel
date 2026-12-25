@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfdi-to-excel"
+version = "0.1.0"
+description = "Convierte CFDI 4.0 y 3.3 (XML del SAT) a Excel (.xlsx) y CSV, con auditoría local del lote. / Convert Mexican CFDI 4.0 and 3.3 XML invoices to Excel and CSV."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Carlos Anaya Ruiz" }]
+keywords = ["cfdi", "cfdi-40", "sat", "mexico", "excel", "xlsx", "csv", "factura-electronica"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Natural Language :: Spanish",
+  "Natural Language :: English",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Typing :: Typed",
+]
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "build>=1", "twine>=5"]
+
+[project.scripts]
+cfdi-to-excel = "cfdi_to_excel.cli:main"
+
+[project.urls]
+Homepage = "https://www.carlosanayaruiz.com"
+"Online Tool" = "https://www.carlosanayaruiz.com/es/herramientas/cfdi-a-excel"
+Repository = "https://github.com/canaya2002/cfdi-to-excel"
+Issues = "https://github.com/canaya2002/cfdi-to-excel/issues"
+Links = "https://www.carlosanayaruiz.com/es/enlaces?src=gh"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cfdi_to_excel = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
