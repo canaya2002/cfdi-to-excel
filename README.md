@@ -162,6 +162,8 @@ Carlos Anaya Ruiz — fundador de la consultora de software, automatización e I
 
 - Sitio: [https://www.carlosanayaruiz.com](https://www.carlosanayaruiz.com)
 - Herramienta web CFDI a Excel: [https://www.carlosanayaruiz.com/es/herramientas/cfdi-a-excel](https://www.carlosanayaruiz.com/es/herramientas/cfdi-a-excel)
+- Agenda una llamada: [https://www.carlosanayaruiz.com/es/agenda](https://www.carlosanayaruiz.com/es/agenda)
+- Repositorio: [https://github.com/canaya2002/cfdi-to-excel](https://github.com/canaya2002/cfdi-to-excel)
 - Enlaces: [https://www.carlosanayaruiz.com/es/enlaces?src=gh](https://www.carlosanayaruiz.com/es/enlaces?src=gh)
 
 ---
@@ -226,4 +228,7 @@ Carlos Anaya Ruiz — fundador de la consultora de software, automatización e I
 
 - Website: [https://www.carlosanayaruiz.com](https://www.carlosanayaruiz.com)
 - Browser tool (English): [https://www.carlosanayaruiz.com/en/tools/cfdi-to-excel](https://www.carlosanayaruiz.com/en/tools/cfdi-to-excel)
+- Browser tool (Spanish): [https://www.carlosanayaruiz.com/es/herramientas/cfdi-a-excel](https://www.carlosanayaruiz.com/es/herramientas/cfdi-a-excel)
+- Book a call: [https://www.carlosanayaruiz.com/es/agenda](https://www.carlosanayaruiz.com/es/agenda)
+- Repository: [https://github.com/canaya2002/cfdi-to-excel](https://github.com/canaya2002/cfdi-to-excel)
 - Links: [https://www.carlosanayaruiz.com/es/enlaces?src=gh](https://www.carlosanayaruiz.com/es/enlaces?src=gh)

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cfdi-to-excel"
-version = "0.1.0"
+version = "0.1.1"
 description = "Convierte CFDI 4.0 y 3.3 (XML del SAT) a Excel (.xlsx) y CSV, con auditoría local del lote. / Convert Mexican CFDI 4.0 and 3.3 XML invoices to Excel and CSV."
 readme = "README.md"
 license = "MIT"
@@ -40,6 +40,7 @@ cfdi-to-excel = "cfdi_to_excel.cli:main"
 Homepage = "https://www.carlosanayaruiz.com"
 "Online Tool" = "https://www.carlosanayaruiz.com/es/herramientas/cfdi-a-excel"
 Repository = "https://github.com/canaya2002/cfdi-to-excel"
+Agenda = "https://www.carlosanayaruiz.com/es/agenda"
 Issues = "https://github.com/canaya2002/cfdi-to-excel/issues"
 Links = "https://www.carlosanayaruiz.com/es/enlaces?src=gh"
 

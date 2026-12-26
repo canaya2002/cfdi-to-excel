@@ -5,7 +5,7 @@ from cfdi_to_excel.exporters import exportar_csv, exportar_xlsx
 from cfdi_to_excel.models import ArchivoFallido, Comprobante, Concepto, Impuesto, Lote
 from cfdi_to_excel.parser import CfdiError, buscar_xml, leer_cfdi, leer_lote
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "ArchivoFallido",
