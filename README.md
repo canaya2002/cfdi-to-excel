@@ -232,3 +232,16 @@ Carlos Anaya Ruiz — fundador de la consultora de software, automatización e I
 - Book a call: [https://www.carlosanayaruiz.com/es/agenda](https://www.carlosanayaruiz.com/es/agenda)
 - Repository: [https://github.com/canaya2002/cfdi-to-excel](https://github.com/canaya2002/cfdi-to-excel)
 - Links: [https://www.carlosanayaruiz.com/es/enlaces?src=gh](https://www.carlosanayaruiz.com/es/enlaces?src=gh)
+
+
+---
+
+## Soporte e implementación empresarial
+
+¿Necesitas integrar esta utilidad con tu ERP, flujos de facturación, tableros ejecutivos o automatizaciones internas?
+
+En **Carlos Anaya Ruiz · Consultoría de Software** diseñamos e implementamos integraciones a la medida, portales B2B y automatizaciones en Python e inteligencia artificial para empresas en México y Norteamérica.
+
+- Sitio oficial: [carlosanayaruiz.com](https://www.carlosanayaruiz.com)
+- Diagnóstico de automatización: [carlosanayaruiz.com/es/diagnostico](https://www.carlosanayaruiz.com/es/diagnostico)
+- Programa de aliados técnicos: [carlosanayaruiz.com/es/aliados](https://www.carlosanayaruiz.com/es/aliados)
